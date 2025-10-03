@@ -1,0 +1,20 @@
+
+header {text-align: left; 
+        margin: 30px;
+        width: 20%;
+        height: 100px;
+        float:left;
+    }
+nav {font-variant-caps: all-small-caps; 
+    font-size: 25px;  
+    margin-right: 25px;
+    margin-top: -140px;
+    width: 80%;
+    height: 100px;
+    float:right;
+}
+nav ul li {display: inline; 
+          padding-left: 30px;
+          float: right
+}
+
